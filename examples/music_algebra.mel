@@ -1,0 +1,24 @@
+tempo 120
+meter 4/4
+scale C major
+instrument Piano
+
+interval fifth = P5
+
+pattern theme {
+    do re mi so
+}
+
+pattern answer =
+    theme
+    |> transpose(fifth)
+    |> reverse
+    |> stretch(1/2)
+
+pattern repeated = theme * 2
+
+play {
+    repeated
+    answer
+}
+

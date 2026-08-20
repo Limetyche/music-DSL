@@ -1,0 +1,27 @@
+[package]
+name = "mel-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mel"
+path = "src/main.rs"
+
+[dependencies]
+mel-audio = { path = "../mel-audio" }
+mel-ast = { path = "../mel-ast" }
+mel-diagnostics = { path = "../mel-diagnostics" }
+mel-instrument = { path = "../mel-instrument" }
+mel-ir = { path = "../mel-ir" }
+mel-lexer = { path = "../mel-lexer" }
+mel-midi = { path = "../mel-midi" }
+mel-melx = { path = "../mel-melx" }
+mel-parser = { path = "../mel-parser" }
+mel-semantic = { path = "../mel-semantic" }
+
+[dev-dependencies]
+mel-core = { path = "../mel-core" }
+
+[lints]
+workspace = true

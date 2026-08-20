@@ -1,0 +1,13 @@
+[package]
+name = "mel-ir"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+mel-core = { path = "../mel-core" }
+mel-diagnostics = { path = "../mel-diagnostics" }
+
+[lints]
+workspace = true
+

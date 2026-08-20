@@ -1,0 +1,12 @@
+tempo 120
+meter 4/4
+scale C major
+instrument Piano
+
+track piano on Piano {
+    | do re mi fa |
+    | so la si do' |
+    | do' si la so |
+    | fa mi re do |
+}
+

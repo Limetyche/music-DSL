@@ -1,0 +1,12 @@
+tempo 120
+meter 4/4
+scale C major
+instrument Piano
+
+pattern theme {
+    | do re mi so |
+}
+
+play theme
+play theme
+

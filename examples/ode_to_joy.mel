@@ -1,0 +1,115 @@
+tempo 120
+meter 4/4
+scale C major
+instrument Piano
+
+pattern opening {
+    | mi mi fa so |
+    | so fa mi re |
+    | do do re mi |
+}
+
+pattern cadence_a {
+    | mi:3/2 re:1/2 re:2 |
+}
+
+pattern cadence_b {
+    | re:3/2 do:1/2 do:2 |
+}
+
+pattern bridge {
+    | re re mi do |
+    | re mi:1/2 fa:1/2 mi do |
+    | re mi:1/2 fa:1/2 mi re |
+    | do re so:2 |
+}
+
+pattern joy_melody = {
+    opening
+    cadence_a
+
+    opening
+    cadence_b
+
+    bridge
+
+    opening
+    cadence_b
+}
+
+pattern C_bar {
+    | [do, mi, so,]:4 |
+}
+
+pattern G7_bar {
+    | [so, si, re fa]:4 |
+}
+
+pattern F_bar {
+    | [fa, la, do]:4 |
+}
+
+pattern joy_harmony = {
+    C_bar
+    G7_bar
+    C_bar
+    G7_bar
+
+    C_bar
+    G7_bar
+    C_bar * 2
+
+    G7_bar
+    F_bar
+    G7_bar * 2
+
+    C_bar
+    G7_bar
+    C_bar * 2
+}
+
+pattern C_bass {
+    | do,:2 so,:2 |
+}
+
+pattern G_bass {
+    | so,:2 re:2 |
+}
+
+pattern F_bass {
+    | fa,:2 do:2 |
+}
+
+pattern joy_bass = {
+    C_bass
+    G_bass
+    C_bass
+    G_bass
+
+    C_bass
+    G_bass
+    C_bass * 2
+
+    G_bass
+    F_bass
+    G_bass * 2
+
+    C_bass
+    G_bass
+    C_bass * 2
+}
+
+dynamics f
+track melody on Piano {
+    joy_melody
+}
+
+dynamics mp
+track harmony on Piano {
+    joy_harmony
+}
+
+dynamics mf
+track bass on Piano {
+    joy_bass
+}

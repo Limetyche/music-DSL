@@ -1,0 +1,14 @@
+tempo 120
+meter 4/4
+scale C major
+
+track melody on Piano {
+    | do re mi so |
+    | la so mi re |
+}
+
+track harmony on Piano {
+    | [do mi so]:4 |
+    | [fa la do']:2 [so si re']:2 |
+}
+

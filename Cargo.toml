@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/mel-cli",
+    "crates/mel-core",
+    "crates/mel-lexer",
+    "crates/mel-ast",
+    "crates/mel-parser",
+    "crates/mel-semantic",
+    "crates/mel-ir",
+    "crates/mel-instrument",
+    "crates/mel-audio",
+    "crates/mel-midi",
+    "crates/mel-melx",
+    "crates/mel-diagnostics",
+]
+
+[workspace.package]
+version = "0.3.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }

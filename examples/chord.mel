@@ -1,0 +1,8 @@
+tempo 100
+meter 4/4
+scale C major
+instrument Piano
+
+| [do mi so]:2 [fa la do']:2 |
+| [so si re']:2 [do mi so]:2 |
+

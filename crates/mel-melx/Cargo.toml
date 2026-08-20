@@ -1,0 +1,18 @@
+[package]
+name = "mel-melx"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+mel-core = { path = "../mel-core" }
+mel-instrument = { path = "../mel-instrument" }
+mel-ir = { path = "../mel-ir" }
+
+[dev-dependencies]
+mel-lexer = { path = "../mel-lexer" }
+mel-parser = { path = "../mel-parser" }
+mel-semantic = { path = "../mel-semantic" }
+
+[lints]
+workspace = true
